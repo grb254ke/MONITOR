@@ -1569,5 +1569,14 @@
     "GlobalpingMultipleLocationsError": "Viacnásobné polohy nie sú podporované, pre každý monitor použite jednu polohu.",
     "360messengerWayToGetUrlAndToken": "API kľúč pre 360messenger môžete získať na {0}.",
     "360messengerErrorNoGroups": "Pre tento účet neboli nájdené žiadne skupiny WhatsApp.",
-    "GlobalpingLocationDescription": "Do poľa polohy môžete zadávať kontinenty, krajiny, regióny, mestá, ASN, ISP alebo cloudové regióny. Filtre môžete kombinovať pomocou znaku {plus} (napr. {amazonPlusGermany} alebo {comcastPlusCalifornia}). Ak je dôležitým ukazovateľom latencia, použite filtre na zúženie polohy na malý región, aby ste sa vyhli výkyvom, a pre lepšiu stabilitu nastavte filter {datacenter}. {fullDocs}."
+    "GlobalpingLocationDescription": "Do poľa polohy môžete zadávať kontinenty, krajiny, regióny, mestá, ASN, ISP alebo cloudové regióny. Filtre môžete kombinovať pomocou znaku {plus} (napr. {amazonPlusGermany} alebo {comcastPlusCalifornia}). Ak je dôležitým ukazovateľom latencia, použite filtre na zúženie polohy na malý región, aby ste sa vyhli výkyvom, a pre lepšiu stabilitu nastavte filter {datacenter}. {fullDocs}.",
+    "fluxerMessageFormat": "Formát správy",
+    "fluxerMessageFormatMinimalist": "Minimalistický (krátky stav)",
+    "fluxerMessageFormatCustom": "Vlastná šablóna",
+    "fluxerUseMessageTemplate": "Použiť vlastnú šablónu správy",
+    "fluxerMessageTemplate": "Šablóna správy",
+    "Fluxer Webhook URL": "Fluxer Webhook URL adresa",
+    "wayToGetFluxerURL": "Získate ju tak, že prejdete do nastavení cieľového kanála > Webhooky > Vytvoriť webhook > Kopírovať URL adresu webhooku.",
+    "fluxerMessageFormatNormal": "Normálny (rozšírené vloženie)",
+    "fluxerUseMessageTemplateDescription": "Ak je táto možnosť povolená, správa bude odoslaná pomocou vlastnej šablóny (LiquidJS). Nechajte pole prázdne, ak chcete použiť predvolený formát Uptime Kuma."
 }
